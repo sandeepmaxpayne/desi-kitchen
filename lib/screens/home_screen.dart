@@ -138,6 +138,12 @@ class _Header extends StatelessWidget {
             onPressed: () => Navigator.pushNamed(context, '/order-summary'),
             icon: const Icon(Icons.location_searching_rounded),
             label: const Text('Track order'),
+          )
+        else
+          FilledButton.tonalIcon(
+            onPressed: () => Navigator.pushNamed(context, '/storage-admin'),
+            icon: const Icon(Icons.cloud_upload_rounded),
+            label: const Text('Storage admin'),
           ),
       ],
     );

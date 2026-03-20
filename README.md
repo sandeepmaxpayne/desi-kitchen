@@ -10,6 +10,7 @@ Desi Kitchen is a Flutter food ordering app built to run on Android, iOS, and we
 - Checkout flow with delivery estimate and payment method selection
 - Live order tracking with prep ETA, arrival ETA, and a rider shown on an in-app map
 - Extra product touches like loyalty points, scheduled delivery, and offer-based discounts
+- Firebase Storage CRUD scaffold with a built-in admin screen
 
 ## Tech approach
 
@@ -38,3 +39,22 @@ You can also target Android or iOS with the usual Flutter device commands once y
 - No backend keys are required
 - The rider map is a custom in-app tracking visualization rather than a third-party maps integration
 - The code is responsive so the experience scales better on web and larger tablets
+
+## Firebase Storage setup
+
+The repo now includes a Firebase Storage integration scaffold, but it still needs your real Firebase credentials.
+
+Add these files and values:
+
+- `android/app/google-services.json`
+- `ios/Runner/GoogleService-Info.plist`
+- Update `lib/firebase_options.dart` with your web, Android, and iOS Firebase values
+
+Then run:
+
+```bash
+flutter pub get
+flutter run
+```
+
+The Firebase Storage CRUD screen is available from the home screen as `Storage admin`.

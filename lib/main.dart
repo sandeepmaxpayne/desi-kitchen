@@ -6,9 +6,13 @@ import 'screens/home_screen.dart';
 import 'screens/order_summary_screen.dart';
 import 'screens/payment_screen.dart';
 import 'screens/splash_screen.dart';
+import 'screens/storage_admin_screen.dart';
 import 'services/app_state.dart';
+import 'services/firebase_bootstrap.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await FirebaseBootstrap.initialize();
   runApp(const DesiKitchenApp());
 }
 
@@ -48,6 +52,7 @@ class DesiKitchenApp extends StatelessWidget {
           '/cart': (_) => const CartScreen(),
           '/payment': (_) => const PaymentScreen(),
           '/order-summary': (_) => const OrderSummaryScreen(),
+          '/storage-admin': (_) => const StorageAdminScreen(),
         },
       ),
     );
